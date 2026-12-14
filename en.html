@@ -275,7 +275,7 @@
     </div>
     <h1>Privacy Policy</h1>
     <div class="meta">
-      <span>Last updated: November 18, 2026</span>
+      <span>Last updated: December 14, 2026</span>
       <span>Applies to: the Lesso app and the website www.lessoapp.com</span>
       <a href="/terms-en">Terms of Use</a>
     </div>
@@ -298,6 +298,7 @@
           <tr><td>Usage events (session start, token use, end of browsing)</td><td>Running the token system and showing personal summaries</td></tr>
           <tr><td>Device token for push notifications</td><td>Sending reminders and updates from the app</td></tr>
           <tr><td>Device type and operating system</td><td>Technical support and improving app compatibility</td></tr>
+          <tr><td>Android install source (the channel the Google Play link came from and, when the install came from the website, the website's random ID)</td><td>Understanding which channels bring people to the app</td></tr>
           <tr><td>Anonymous in-app usage events (for example opening the app, onboarding steps, taps on main buttons, and which social media apps were chosen for supervision from the supported list)</td><td>Understanding general usage patterns and improving the app, via Firebase Analytics. These do not include a name, email address or screen content</td></tr>
           <tr><td>Crash reports and technical errors (error description, device model, operating system version and app version)</td><td>Finding and fixing bugs and improving app stability, via Firebase Crashlytics. These do not include a name, email address or screen content</td></tr>
         </tbody>
@@ -358,9 +359,11 @@
       <ul class="plain">
         <li><strong>iPhone waitlist:</strong> People who join the waitlist leave their name, email address and, optionally, a phone number. We use these details only to let you know when Lesso arrives on the App Store and to invite you to the beta. They are sent through FormSubmit, a service that forwards the form to the <a href="mailto:support@lessoapp.com">support@lessoapp.com</a> mailbox, and are not stored in the app's database. They are not used for anything else and are not shared with anyone.</li>
         <li><strong>Visit statistics:</strong> To understand how many people visit the site and where they come from, the site uses Vercel Web Analytics. It counts page views, device type, country and referral source (for example, Instagram). It does not use cookies, does not identify visitors personally and does not track them across other sites.</li>
-        <li><strong>Cookies:</strong> The site does not use cookies and does not store anything in your browser.</li>
-        <li><strong>Google Play link:</strong> The "Get for Android" button takes you to Google Play with a short code showing which channel you came from, with no personal details. From that point, Google's privacy policy applies.</li>
-        <li><strong>Retention and deletion:</strong> Waitlist details are kept until we send the iPhone launch update, and are then deleted. You can ask us to delete them sooner by emailing <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>.</li>
+        <li><strong>Visits and download-button taps:</strong> The site also records in Lesso's database each visit and each tap on a store download button, together with a random ID, the page, the language and the source you came from. The random ID is created in your browser on your first visit and is not linked to a name or email address. No IP address is stored.</li>
+        <li><strong>Cookies and browser storage:</strong> The site does not use cookies. The only thing it stores in your browser is the random ID described above, and you can delete it at any time by clearing the site's data in your browser.</li>
+        <li><strong>Google Play link:</strong> The "Get for Android" button takes you to Google Play with a short code showing which channel you came from and the random ID, with no personal details. If the app is installed from that link, it reads the code on first launch and saves it with the account, so we know which channel the signup came from. From the moment you reach Google Play, Google's privacy policy applies.</li>
+        <li><strong>App Store link:</strong> The iPhone download button takes you to the App Store with a code showing which channel and language you came from. Apple shows us only total download counts per channel, with no information about individual users. From that point, Apple's privacy policy applies.</li>
+        <li><strong>Retention and deletion:</strong> Waitlist details are kept until we send the iPhone launch update, and are then deleted. You can ask us to delete them sooner by emailing <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>. Visit and tap records are kept for statistics and contain no identifying details.</li>
       </ul>
     </div>
   </section>
