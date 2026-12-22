@@ -275,7 +275,7 @@
     </div>
     <h1>Privacy Policy</h1>
     <div class="meta">
-      <span>Last updated: December 17, 2026</span>
+      <span>Last updated: December 22, 2026</span>
       <span>Applies to: the Lesso app and the website www.lessoapp.com</span>
       <a href="/terms-en">Terms of Use</a>
     </div>
@@ -294,12 +294,13 @@
           <tr><th>Type of data</th><th>Purpose</th></tr>
         </thead>
         <tbody>
-          <tr><td>Email address, name, encrypted password</td><td>Creating an account and signing in to the app</td></tr>
+          <tr><td>Email address, name, encrypted password</td><td>Creating an account and signing in to the app, and sending emails from Lesso as described in section 7</td></tr>
           <tr><td>Usage events (session start, token use, end of browsing, screens opened and taps on the app's buttons, including taps that got no response or were repeated quickly)</td><td>Running the token system, showing personal summaries, and finding places in the app that are hard to use. The app does not record the screen and does not save anything you type</td></tr>
           <tr><td>Device token for push notifications</td><td>Sending reminders and updates from the app</td></tr>
           <tr><td>Device type and operating system</td><td>Technical support and improving app compatibility</td></tr>
           <tr><td>Android install source (the channel the Google Play link came from and, when the install came from the website, the website's random ID)</td><td>Understanding which channels bring people to the app</td></tr>
           <tr><td>Anonymous in-app usage events (for example opening the app, onboarding steps, taps on main buttons, and which social media apps were chosen for supervision from the supported list)</td><td>Understanding general usage patterns and improving the app, via Firebase Analytics. These do not include a name, email address or screen content</td></tr>
+          <tr><td>Emails sent by Lesso, clicks on links in them, and whether the app was opened in the week after an email</td><td>Knowing which emails help, and never sending the same email twice, as described in section 7</td></tr>
           <tr><td>Crash reports and technical errors (error description, device model, operating system version and app version)</td><td>Finding and fixing bugs and improving app stability, via Firebase Crashlytics. These do not include a name, email address or screen content</td></tr>
         </tbody>
       </table>
@@ -327,6 +328,7 @@
         <li><strong>Firebase Analytics (Google):</strong> receives anonymous in-app usage events (for example opening the app, completing onboarding steps, tapping main buttons), as well as which social media apps (from the fixed list the app supports) the user chose to supervise, in order to analyze general usage patterns and improve the app. It does not receive a name, email address, password or screen content, and the data is not used for advertising.</li>
         <li><strong>Firebase Crashlytics (Google):</strong> receives crash reports and technical errors (error description, device model, operating system version and app version) so that we can find and fix bugs. It does not receive a name, email address, password or screen content, and the data is not used for advertising.</li>
         <li><strong>Pexels:</strong> an external video library that provides calming nature videos on the "soft landing" screen at the end of a session. It does not receive any identifying data about the user.</li>
+        <li><strong>Resend:</strong> Lesso's email delivery service. It receives the email address, first name and email content in order to send the email, as described in section 7. Resend's own open and click tracking is turned off.</li>
         <li><strong>Microsoft Clarity:</strong> on the website only, not in the app. Records how visitors use the site's pages so we can improve them, as described in section 6. It does not receive a name, email address or password.</li>
       </ul>
     </div>
@@ -371,7 +373,20 @@
   </section>
 
   <section class="block">
-    <h2><span class="num">07</span> Changes to this policy</h2>
+    <h2><span class="num">07</span> Emails from Lesso</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><strong>Which emails:</strong> Registered users may get emails from us about using Lesso, for example help finishing setup, tips, or a reminder after a while without using the app. Account emails, such as a password reset, are sent the same way. Emails are written in the app's language and sent at the hours when the app is usually used, based on the usage events in section 1.</li>
+        <li><strong>Sent through Resend:</strong> Emails are sent through Resend (Resend, Inc.), an email delivery service. Resend receives the email address, the first name used in the greeting and the email's content, and uses them only to send the email. Resend's built-in open and click tracking is turned off. Resend's privacy policy also applies to this information.</li>
+        <li><strong>Click tracking:</strong> Links in the email go through a Lesso address on the website (www.lessoapp.com/r/...). This records in Lesso's database which link in the email you clicked, and then takes you to the page itself. No IP address and no cookies are stored. A link to the website also marks the visit as coming from the email, so the visit and a store-button tap after it are recorded with that source, as described in section 6. We also check whether the app was opened or a token was used in the week after the email. Whether the email itself was opened is not tracked.</li>
+        <li><strong>Records and copies:</strong> A record of each email sent (its type and when it was sent) is kept, so the same email is never sent twice and emails don't come too often. A hidden copy of each email goes to Lesso's own mailbox, which is also where replies arrive.</li>
+        <li><strong>Stopping these emails:</strong> You can stop these emails at any time: reply to the email with the word "unsubscribe", or write to <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>. Account emails, such as a password reset, are sent only when you ask for them.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">08</span> Changes to this policy</h2>
     <p>
       If this privacy policy is materially updated, the "Last updated" date at the top of this page will change accordingly.
       We recommend checking this page from time to time.
@@ -379,7 +394,7 @@
   </section>
 
   <section class="block">
-    <h2><span class="num">08</span> Contact</h2>
+    <h2><span class="num">09</span> Contact</h2>
     <div class="card contact">
       <span>For questions, deletion requests or privacy inquiries:</span>
       <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>
