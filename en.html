@@ -280,132 +280,91 @@
       <a href="/terms-en">Terms of Use</a>
     </div>
     <p class="lede">
-      Lesso is an app that helps reduce scrolling time on social media using a system of time tokens.
-      This document explains in plain language what data is collected, what it is used for, and who it is shared with.
+      Lesso helps you spend less time on social media. This page explains in short what information we collect, why, and what your rights are.
     </p>
   </header>
 
   <section class="block">
-    <h2><span class="num">01</span> What data is collected</h2>
-    <div class="card table-wrap">
-      <table>
-        <caption>Data stored in the user's account</caption>
-        <thead>
-          <tr><th>Type of data</th><th>Purpose</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Email address, name, encrypted password</td><td>Creating an account and signing in to the app, and sending emails from Lesso as described in section 7</td></tr>
-          <tr><td>Usage events (session start, token use, end of browsing, screens opened and taps on the app's buttons, including taps that got no response or were repeated quickly)</td><td>Running the token system, showing personal summaries, and finding places in the app that are hard to use. The app does not record the screen and does not save anything you type</td></tr>
-          <tr><td>Device token for push notifications</td><td>Sending reminders and updates from the app</td></tr>
-          <tr><td>Device type and operating system</td><td>Technical support and improving app compatibility</td></tr>
-          <tr><td>Android install source (the channel the Google Play link came from and, when the install came from the website, the website's random ID)</td><td>Understanding which channels bring people to the app</td></tr>
-          <tr><td>Anonymous in-app usage events (for example opening the app, onboarding steps, taps on main buttons, and which social media apps were chosen for supervision from the supported list)</td><td>Understanding general usage patterns and improving the app, via Firebase Analytics. These do not include a name, email address or screen content</td></tr>
-          <tr><td>Emails sent by Lesso, clicks on links in them, and whether the app was opened in the week after an email</td><td>Knowing which emails help, and never sending the same email twice, as described in section 7</td></tr>
-          <tr><td>Crash reports and technical errors (error description, device model, operating system version and app version)</td><td>Finding and fixing bugs and improving app stability, via Firebase Crashlytics. These do not include a name, email address or screen content</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h2><span class="num">01</span> Who we are</h2>
+    <p>Lesso is responsible for your information (the data controller). For any privacy question, write to <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>.</p>
   </section>
 
   <section class="block">
-    <h2><span class="num">02</span> Special Android permissions</h2>
-    <p>Lesso asks for two sensitive permissions that are required for blocking to work, plus one optional permission, and uses them only for the purposes described:</p>
+    <h2><span class="num">02</span> What we collect and why</h2>
     <div class="card">
       <ul class="plain">
-        <li><strong>Accessibility Service:</strong> used to detect when one of the apps the user chose to block (such as Instagram or TikTok) is opened, and to return the user to Lesso's pause screen when the allotted time is up. The service checks which app is currently open, and in a browser also the site address in the address bar, to recognize a visit to a social network. In addition, the address of the last social network page you browsed in a browser is stored on the device only, to take you back to it after a break, and is not sent to the server.</li>
-        <li><strong>Screens where time isn't counted:</strong> On Instagram, Facebook and LinkedIn, time isn't counted while you're on your own profile, writing a post or answering comments on your post (and on LinkedIn also in notifications, job search and post analytics). To recognize these screens, the accessibility service checks whether they show fixed parts of the app's interface, such as a button's ID or a label like "Edit intro" or "• You". The service <strong>does not read, record or store the content itself</strong> - posts, messages, comments or anything you type - and nothing from the screen is sent to the server. One exception: on Instagram, the usernames of your own accounts are stored on the device only, to recognize your posts. On each day this pause works, one usage event with the date and the app's version (Instagram, Facebook or LinkedIn) is recorded, so we know if an app update broke the detection.</li>
-        <li><strong>Display over other apps:</strong> used to show the floating timer bubble over the blocked app, so the user can see how much time is left.</li>
-        <li><strong>Usage Access (optional):</strong> if the user allows it, the app reads how much time was spent in the supported social networks and in apps added for blocking, to show the statistics. In addition, the "More apps" window shows each app's weekly usage time, to help choose which apps to add. All of this data stays on the device and is not sent to the server.</li>
+        <li><strong>Account:</strong> name, email and an encrypted password, to create your account, sign you in and send you emails about using Lesso.</li>
+        <li><strong>App use:</strong> when you start and stop browsing, which tokens you use, which screens you open and what you tap. This runs your tokens and summaries and helps us improve the app. The app doesn't record your screen or save what you type.</li>
+        <li><strong>Device:</strong> device type and operating system, a notification ID and crash reports, for support and bug fixes.</li>
+        <li><strong>Install source:</strong> which channel brought you, such as Instagram or our website, so we know what brings people to Lesso.</li>
+      </ul>
+    </div>
+    <p>No law requires you to give us information, but without an email you can't open an account. We use your information to provide the service you asked for (performance of a contract), and usage data and emails also to improve Lesso (legitimate interest). The Android permissions are based on your consent, and you can turn them off at any time in your phone's settings.</p>
+  </section>
+
+  <section class="block">
+    <h2><span class="num">03</span> Android permissions</h2>
+    <div class="card">
+      <ul class="plain">
+        <li><strong>Accessibility service:</strong> detects when an app you chose to limit is opened, and in a browser also a social media address, so it can take you to Lesso's break screen when your time is up. To avoid counting time on screens like your own profile or a post you're writing, it looks for fixed parts of the app's interface, such as an "Edit intro" button. It doesn't read or save posts, messages or anything you type, and nothing from your screen is sent to us. Only on your phone, it keeps the last social media page you visited in a browser and, on Instagram, the usernames of your own accounts. On each day this detection ran, one event with the date and the app's version is sent to us.</li>
+        <li><strong>Display over other apps:</strong> to show the floating timer.</li>
+        <li><strong>Usage access (optional):</strong> to show screen-time statistics. This data stays on your phone.</li>
       </ul>
     </div>
   </section>
 
   <section class="block">
-    <h2><span class="num">03</span> Who the data is shared with</h2>
-    <p>The data is not sold and is not shared for advertising. It is processed by the following providers, solely to operate the service:</p>
+    <h2><span class="num">04</span> The website</h2>
     <div class="card">
       <ul class="plain">
-        <li><strong>Supabase:</strong> database storage (user account, usage events, notification token). All data is stored only in a secure database with restricted access permissions, and is not shared with spreadsheets or any other external tools.</li>
-        <li><strong>Firebase Analytics (Google):</strong> receives anonymous in-app usage events (for example opening the app, completing onboarding steps, tapping main buttons), as well as which social media apps (from the fixed list the app supports) the user chose to supervise, in order to analyze general usage patterns and improve the app. It does not receive a name, email address, password or screen content, and the data is not used for advertising.</li>
-        <li><strong>Firebase Crashlytics (Google):</strong> receives crash reports and technical errors (error description, device model, operating system version and app version) so that we can find and fix bugs. It does not receive a name, email address, password or screen content, and the data is not used for advertising.</li>
-        <li><strong>Pexels:</strong> an external video library that provides calming nature videos on the "soft landing" screen at the end of a session. It does not receive any identifying data about the user.</li>
-        <li><strong>Resend:</strong> Lesso's email delivery service. It receives the email address, first name and email content in order to send the email, as described in section 7. Resend also records whether an email was opened. Resend's click tracking is off.</li>
-        <li><strong>Microsoft Clarity:</strong> on the website only, not in the app. Records how visitors use the site's pages so we can improve them, as described in section 6. It does not receive a name, email address or password.</li>
+        <li><strong>iPhone waitlist:</strong> name, email and, if you chose, a phone number, only to tell you when the app launches. The details are deleted after that update.</li>
+        <li><strong>Statistics:</strong> we record site visits and taps on the download buttons, with a random ID that isn't linked to your name or email, and without an IP address.</li>
+        <li><strong>Microsoft Clarity:</strong> records scrolling, taps and mouse movements on the site, so we can see where it's unclear. Text typed into forms is hidden. Recordings are kept for 30 days. Clarity sets two cookies (_clck and _clsk) for up to a year, and you can block them in your browser settings.</li>
+        <li><strong>Store links:</strong> carry a code for the channel you came from, with no personal details. In the store itself, Google's or Apple's policy applies.</li>
       </ul>
     </div>
   </section>
 
   <section class="block">
-    <h2><span class="num">04</span> Data retention and deletion</h2>
-    <p>Data is kept for as long as the Lesso account is active. To request deletion of the account and all data associated with it:</p>
-    <div class="card">
-      <ol class="steps">
-        <li>Send an email to <a href="mailto:support@lessoapp.com">support@lessoapp.com</a> from the email address registered to the account, with the subject "Lesso account deletion request".</li>
-        <li>The request will be handled within up to 14 business days, and a confirmation email will be sent once the deletion is complete.</li>
-      </ol>
-      <p class="deletion-scope">
-        Once the request is approved, the email address, name, password (encrypted) and notification token associated with the account are permanently deleted. Usage events (session history and token use) are not deleted. Instead, they are permanently disconnected from your identity and kept in anonymous form only, with no way of linking them back to you, in order to preserve the research value of the aggregated data. There is no additional retention period beyond the time needed to handle the request itself.
-      </p>
-    </div>
+    <h2><span class="num">05</span> Emails</h2>
+    <p>Registered users sometimes get an email from us, for example help finishing setup or tips. We record which emails were sent, whether they were opened, which link you clicked and whether you came back to the app in the week after, to improve our emails. You can stop them at any time with the link at the bottom of the email or by replying "unsubscribe". Blocking images in your email app prevents open tracking.</p>
   </section>
 
   <section class="block">
-    <h2><span class="num">05</span> Security</h2>
-    <p>
-      Communication between the app and the servers is encrypted (HTTPS), and user passwords are stored as an encrypted value (hash), not as plain text.
-      Access to the database is restricted using row-level access policies (Row Level Security).
-    </p>
-  </section>
-
-  <section class="block">
-    <h2><span class="num">06</span> The website www.lessoapp.com</h2>
+    <h2><span class="num">06</span> Who we share information with</h2>
+    <p>We don't sell information or share it for advertising. These providers process it for us, only to run Lesso:</p>
     <div class="card">
       <ul class="plain">
-        <li><strong>iPhone waitlist:</strong> People who join the waitlist leave their name, email address and, optionally, a phone number. We use these details only to let you know when Lesso arrives on the App Store and to invite you to the beta. They are sent through FormSubmit, a service that forwards the form to the <a href="mailto:support@lessoapp.com">support@lessoapp.com</a> mailbox, and are not stored in the app's database. They are not used for anything else and are not shared with anyone.</li>
-        <li><strong>Visit statistics:</strong> To understand how many people visit the site and where they come from, the site uses Vercel Web Analytics. It counts page views, device type, country and referral source (for example, Instagram). It does not use cookies, does not identify visitors personally and does not track them across other sites.</li>
-        <li><strong>Visits and download-button taps:</strong> The site also records in Lesso's database each visit and each tap on a store download button, together with a random ID, the page, the language and the source you came from. The random ID is created in your browser on your first visit and is not linked to a name or email address. No IP address is stored.</li>
-        <li><strong>Visit recordings and heatmaps (Microsoft Clarity):</strong> To see how the site is used and where it can be clearer, the site uses Microsoft Clarity. It records mouse movements, taps, scrolling and the pages you view, so a visit can be replayed as a recording and visits can be combined into heatmaps. It also records the device type, browser, approximate location and the source you came from, and uses this to recognize automated visits (bots). Text typed into forms, such as the iPhone waitlist form, is hidden and not recorded, and Clarity does not receive the random ID described above, your name or your email address. Microsoft processes this data on our behalf. Recordings are kept for 30 days and heatmaps for up to 9 months. Microsoft's privacy statement also applies to this data. Visits from the European Economic Area, the UK and Switzerland are measured without Clarity cookies.</li>
-        <li><strong>Cookies and browser storage:</strong> The site stores in your browser the random ID described above. Microsoft Clarity also sets two cookies of its own (_clck and _clsk), which connect the pages of one visit and recognize a returning visitor, for up to one year. You can delete all of these at any time by clearing the site's data in your browser, and you can block cookies in your browser settings.</li>
-        <li><strong>Google Play link:</strong> The "Get for Android" button takes you to Google Play with a short code showing which channel you came from and the random ID, with no personal details. If the app is installed from that link, it reads the code on first launch and saves it with the account, so we know which channel the signup came from. From the moment you reach Google Play, Google's privacy policy applies.</li>
-        <li><strong>App Store link:</strong> The iPhone download button takes you to the App Store with a code showing which channel and language you came from. Apple shows us only total download counts per channel, with no information about individual users. From that point, Apple's privacy policy applies.</li>
-        <li><strong>Retention and deletion:</strong> Waitlist details are kept until we send the iPhone launch update, and are then deleted. You can ask us to delete them sooner by emailing <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>. Visit and tap records are kept for statistics and contain no identifying details.</li>
+        <li><strong>Supabase:</strong> our database.</li>
+        <li><strong>Google Firebase:</strong> usage statistics and crash reports, without your name or email.</li>
+        <li><strong>Resend:</strong> sending emails and open tracking.</li>
+        <li><strong>Microsoft Clarity and Vercel:</strong> website statistics only.</li>
+        <li><strong>FormSubmit:</strong> the waitlist form.</li>
+        <li><strong>Pexels:</strong> the nature videos on the end screen, with no identifying information.</li>
       </ul>
     </div>
+    <p>These providers store information outside Israel and the EU, in Australia, Japan and the United States. We share information with authorities only if the law requires it.</p>
   </section>
 
   <section class="block">
-    <h2><span class="num">07</span> Emails from Lesso</h2>
-    <div class="card">
-      <ul class="plain">
-        <li><strong>Which emails:</strong> Registered users may get emails from us about using Lesso, for example help finishing setup, tips, or a reminder after a while without using the app. Account emails, such as a password reset, are sent separately from Lesso's own mailbox. Emails are written in the app's language and sent at the hours when the app is usually used, based on the usage events in section 1.</li>
-        <li><strong>Sent through Resend:</strong> Emails are sent through Resend (Resend, Inc.), an email delivery service. Resend receives the email address, the first name used in the greeting and the email's content, and uses them only to send the email. Resend's click tracking is off, and it doesn't change the links in the email. Resend's privacy policy also applies to this information.</li>
-        <li><strong>Click tracking:</strong> Links in the email go through a Lesso address on the website (www.lessoapp.com/r/...). This records in Lesso's database which link in the email you clicked, and then takes you to the page itself. No IP address and no cookies are stored. A link to the website also marks the visit as coming from the email, so the visit and a store-button tap after it are recorded with that source, as described in section 6. We also check whether the app was opened or a token was used in the week after the email.</li>
-        <li><strong>Email opens:</strong> Our emails are sent through Resend, which provides us with open tracking, so we know whether an email we sent was opened and when. We use this only to improve our emails. You can prevent it by blocking images in your email app.</li>
-        <li><strong>Records and copies:</strong> A record of each email sent (its type and when it was sent) is kept, so the same email is never sent twice and emails don't come too often. Before an email is sent, a copy of it goes to Lesso's own mailbox for review, which is also where replies arrive.</li>
-        <li><strong>Stopping these emails:</strong> You can stop these emails at any time: click the unsubscribe link at the bottom of the email, reply to the email with the word "unsubscribe", or write to <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>. The unsubscribe link is personal to each recipient: clicking it opens a page on Lesso's website that removes the address from these emails right away, and we get a notice that it happened. Unsubscribing doesn't change anything in your account or in the app. Account emails, such as a password reset, are sent only when you ask for them.</li>
-      </ul>
-    </div>
+    <h2><span class="num">07</span> How long we keep it</h2>
+    <p>As long as your account is active. When you delete your account, your name, email, password and notification ID are deleted. Usage history is kept only with no link to you, for statistics.</p>
   </section>
 
   <section class="block">
-    <h2><span class="num">08</span> Changes to this policy</h2>
-    <p>
-      If this privacy policy is materially updated, the "Last updated" date at the top of this page will change accordingly.
-      We recommend checking this page from time to time.
-    </p>
+    <h2><span class="num">08</span> Your rights</h2>
+    <p>You can ask to see the information we hold about you, correct it, or delete your account. Email <a href="mailto:support@lessoapp.com">support@lessoapp.com</a> from the address on your account, and we'll answer within 14 business days. Users in the EU and the UK can also object to how we use their information, restrict it, or get a copy of it in a file. If we didn't handle your request properly, you can complain to Israel's Privacy Protection Authority, or to the data protection authority in your country.</p>
   </section>
 
   <section class="block">
-    <h2><span class="num">09</span> Contact</h2>
-    <div class="card contact">
-      <span>For questions, deletion requests or privacy inquiries:</span>
-      <a href="mailto:support@lessoapp.com">support@lessoapp.com</a>
-    </div>
+    <h2><span class="num">09</span> Security</h2>
+    <p>Connections are encrypted, passwords are stored encrypted, and access to the database is restricted.</p>
   </section>
 
-  <footer>
-    This document describes the current policy of the Lesso app. Nothing in this document constitutes legal advice.
-  </footer>
+  <section class="block">
+    <h2><span class="num">10</span> Changes</h2>
+    <p>If we change anything important in this policy, we'll update the date at the top of the page.</p>
+  </section>
 </div>
 </body>
 </html>
